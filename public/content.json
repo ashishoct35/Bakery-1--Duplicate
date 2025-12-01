@@ -1,0 +1,360 @@
+{
+    "site_title": "The Noodles Factory",
+    "brand": {
+        "logo": "images/logotnf.png",
+        "tagline": "Authentic Noodles & Rich Broth",
+        "primary_color": "#5D4037",
+        "accent_color": "#D4AF37"
+    },
+    "outlets": [
+        {
+            "id": "Gwarko",
+            "name": "The noodles Factory - Gwarko",
+            "is_featured": true,
+            "hero_title": "Fresh Noodles, Keema & Happiness",
+            "hero_subtitle": "Hand-pulled noodles and slow-cooked broth in the heart of Lalitpur.",
+            "hero_image": "images/panda.jpg.png",
+            "cover_image": "images/yala-cover.jpg",
+            "address": "Bakhundol, Lalitpur",
+            "phone": "+977 9800000000",
+            "whatsapp": "+977 9800000000",
+            "email": "hello@yala.crave.com",
+            "google_map_embed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.467979633907!2d85.3147!3d27.6725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDQwJzIxLjAiTiA4NcKwMTgnNTIuOSJF!5e0!3m2!1sen!2snp!4v1600000000000!5m2!1sen!2snp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+            "opening_hours": [
+                {
+                    "day": "Sunday",
+                    "hours": "8:00 AM – 8:30 PM"
+                },
+                {
+                    "day": "Monday",
+                    "hours": "8:00 AM – 8:30 PM"
+                },
+                {
+                    "day": "Tuesday",
+                    "hours": "8:00 AM – 8:30 PM"
+                },
+                {
+                    "day": "Wednesday",
+                    "hours": "8:00 AM – 8:30 PM"
+                },
+                {
+                    "day": "Thursday",
+                    "hours": "8:00 AM – 8:30 PM"
+                },
+                {
+                    "day": "Friday",
+                    "hours": "8:00 AM – 8:30 PM"
+                },
+                {
+                    "day": "Saturday",
+                    "hours": "8:00 AM – 8:30 PM"
+                }
+            ]
+        },
+        {
+            "id": "central",
+            "name": "Crave Central Kitchen - Manbhawan",
+            "is_featured": false,
+            "hero_title": "Central Kitchen & Cakes To Go",
+            "hero_subtitle": "Where your favorite cakes are crafted fresh every day.",
+            "hero_image": "images/central-hero.jpg",
+            "cover_image": "images/central-cover.jpg",
+            "address": "Manbhawan, Lalitpur",
+            "phone": "+977 9811111111",
+            "whatsapp": "+977 9811111111",
+            "email": "central@crave.com",
+            "google_map_embed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.0!2d85.32!3d27.67!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDQwJzIxLjAiTiA4NcKwMTgnNTIuOSJF!5e0!3m2!1sen!2snp!4v1600000000000!5m2!1sen!2snp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+            "opening_hours": [
+                {
+                    "day": "Sunday",
+                    "hours": "9:00 AM – 7:00 PM"
+                },
+                {
+                    "day": "Monday",
+                    "hours": "9:00 AM – 7:00 PM"
+                },
+                {
+                    "day": "Tuesday",
+                    "hours": "9:00 AM – 7:00 PM"
+                },
+                {
+                    "day": "Wednesday",
+                    "hours": "9:00 AM – 7:00 PM"
+                },
+                {
+                    "day": "Thursday",
+                    "hours": "9:00 AM – 7:00 PM"
+                },
+                {
+                    "day": "Friday",
+                    "hours": "9:00 AM – 7:00 PM"
+                },
+                {
+                    "day": "Saturday",
+                    "hours": "9:00 AM – 7:00 PM"
+                }
+            ]
+        },
+        {
+            "id": "jhamsikhel",
+            "name": "Crave Jhamsikhel",
+            "is_featured": false,
+            "hero_title": "Coffee & Conversations",
+            "hero_subtitle": "The perfect spot for your morning brew.",
+            "hero_image": "images/jhamsikhel-hero.jpg",
+            "cover_image": "images/jhamsikhel-cover.jpg",
+            "address": "Jhamsikhel, Lalitpur",
+            "phone": "+977 9822222222",
+            "whatsapp": "+977 9822222222",
+            "email": "jhamsikhel@crave.com",
+            "google_map_embed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.0!2d85.30!3d27.68!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDQwJzIxLjAiTiA4NcKwMTgnNTIuOSJF!5e0!3m2!1sen!2snp!4v1600000000000!5m2!1sen!2snp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+            "opening_hours": [
+                {
+                    "day": "Sunday",
+                    "hours": "7:00 AM – 9:00 PM"
+                }
+            ]
+        }
+    ],
+    "specials": [
+        {
+            "name": "Signature Tonkotsu Ramen",
+            "price": "NPR 320",
+            "badge": "Bestseller",
+            "image": "images/special-tiramisu.jpg",
+            "description": "Creamy, coffee-soaked classic our regulars swear by."
+        },
+        {
+            "name": "Spicy Dan Dan Noodles",
+            "price": "NPR 280",
+            "badge": "Customer Favorite",
+            "image": "images/special-oreo.jpg",
+            "description": "Rich, thick and perfectly balanced – not too sweet."
+        },
+        {
+            "name": "Chicken Thukpa",
+            "price": "NPR 300",
+            "badge": "New",
+            "image": "images/panda.png",
+            "description": "Premium Japanese matcha with steamed milk."
+        }
+    ],
+    "menu_categories": [
+        {
+            "name": "Classic Cakes (1LB)",
+            "slug": "classic-cakes",
+            "items": [
+                {
+                    "name": "Mocha Cake",
+                    "price": "NPR 1000",
+                    "image": "images/menu-mocha.jpg",
+                    "tags": [
+                        "1lb"
+                    ]
+                },
+                {
+                    "name": "Chocolate",
+                    "price": "NPR 950",
+                    "image": "images/menu-chocolate.jpg",
+                    "tags": [
+                        "1lb"
+                    ]
+                },
+                {
+                    "name": "Dark and White Cake",
+                    "price": "NPR 950",
+                    "image": "images/menu-dark-white.jpg",
+                    "tags": [
+                        "1lb"
+                    ]
+                },
+                {
+                    "name": "Blueberry Cake",
+                    "price": "NPR 900",
+                    "image": "images/menu-blueberry-cake.jpg",
+                    "tags": [
+                        "1lb"
+                    ]
+                },
+                {
+                    "name": "Butterscotch",
+                    "price": "NPR 900",
+                    "image": "images/menu-butterscotch.jpg",
+                    "tags": [
+                        "1lb"
+                    ]
+                },
+                {
+                    "name": "White/Black Forest",
+                    "price": "NPR 850",
+                    "image": "images/menu-forest.jpg",
+                    "tags": [
+                        "1lb"
+                    ]
+                },
+                {
+                    "name": "Mud Cake",
+                    "price": "NPR 850",
+                    "image": "images/menu-mud.jpg",
+                    "tags": [
+                        "1lb"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Specialty Cakes (1LB)",
+            "slug": "specialty-cakes",
+            "items": [
+                {
+                    "name": "Baked Cheese Cake",
+                    "price": "NPR 1750",
+                    "image": "images/menu-baked-cheese.jpg",
+                    "tags": [
+                        "premium"
+                    ]
+                },
+                {
+                    "name": "Double Chocolate Cake",
+                    "price": "NPR 1450",
+                    "image": "images/menu-double-choc.jpg",
+                    "tags": [
+                        "rich"
+                    ]
+                },
+                {
+                    "name": "Matcha Cake",
+                    "price": "NPR 1200",
+                    "image": "images/menu-matcha-cake.jpg",
+                    "tags": [
+                        "premium"
+                    ]
+                },
+                {
+                    "name": "Tiramisu Cake",
+                    "price": "NPR 1200",
+                    "image": "images/menu-tiramisu-cake.jpg",
+                    "tags": [
+                        "bestseller"
+                    ]
+                },
+                {
+                    "name": "Mousseline Cake",
+                    "price": "NPR 1100",
+                    "image": "images/menu-mousseline.jpg",
+                    "tags": [
+                        "rich"
+                    ]
+                },
+                {
+                    "name": "Seasonal Fruit Cake",
+                    "price": "NPR 1000",
+                    "image": "images/menu-fruit.jpg",
+                    "tags": []
+                },
+                {
+                    "name": "Red Velvet Cake",
+                    "price": "NPR 950",
+                    "image": "images/menu-redvelvet.jpg",
+                    "tags": []
+                },
+                {
+                    "name": "Brownie Cake",
+                    "price": "NPR 900",
+                    "image": "images/menu-brownie.jpg",
+                    "tags": []
+                }
+            ]
+        },
+        {
+            "name": "Pastries & Drinks",
+            "slug": "pastries-drinks",
+            "items": [
+                {
+                    "name": "Butter Croissant",
+                    "price": "NPR 150",
+                    "image": "images/menu-croissant.jpg",
+                    "tags": [
+                        "fresh"
+                    ]
+                },
+                {
+                    "name": "Pain au Chocolat",
+                    "price": "NPR 180",
+                    "image": "images/menu-pain-chocolat.jpg",
+                    "tags": []
+                },
+                {
+                    "name": "Oreo Milkshake",
+                    "price": "NPR 280",
+                    "image": "images/menu-oreo-milkshake.jpg",
+                    "tags": [
+                        "popular"
+                    ]
+                },
+                {
+                    "name": "Cafe Latte",
+                    "price": "NPR 220",
+                    "image": "images/menu-latte.jpg",
+                    "tags": []
+                },
+                {
+                    "name": "Cappuccino",
+                    "price": "NPR 200",
+                    "image": "images/menu-cappuccino.jpg",
+                    "tags": []
+                }
+            ]
+        }
+    ],
+    "gallery": [
+        {
+            "image": "images/gallery-1.jpg",
+            "caption": "Tiramisu slice ready to serve"
+        },
+        {
+            "image": "images/gallery-2.jpg",
+            "caption": "Cozy corner at Crave Yala"
+        },
+        {
+            "image": "images/gallery-3.jpg",
+            "caption": "Freshly baked croissants"
+        },
+        {
+            "image": "images/gallery-4.jpg",
+            "caption": "Our barista pouring latte art"
+        },
+        {
+            "image": "images/gallery-5.jpg",
+            "caption": "Outdoor seating area"
+        },
+        {
+            "image": "images/gallery-6.jpg",
+            "caption": "Birthday cake custom order"
+        },
+        {
+            "image": "images/panda.png",
+            "caption": "Momo"
+        },
+        {
+            "image": "images/gallery-8.jpg",
+            "caption": "Selection of pastries"
+        }
+    ],
+    "reviews": [
+        "“The tiramisu and mousseline cake are insanely good. Cozy vibes, slow songs, free Wi-Fi – perfect spot to unwind.”",
+        "“Atmosphere is peaceful, staff are kind and the cakes are always fresh. One of my favourite dessert spots in Patan.”",
+        "“The Oreo milkshake and blueberry cheesecake were rich and full of flavour. Definitely coming back.”"
+    ],
+    "social": {
+        "facebook": "https://facebook.com",
+        "instagram": "https://instagram.com",
+        "tiktok": "https://tiktok.com",
+        "google_maps": "https://maps.app.goo.gl"
+    },
+    "contact": {
+        "default_outlet_id": "yala",
+        "general_email": "hello@crave.com",
+        "general_phone": "+977 9800000000"
+    }
+}

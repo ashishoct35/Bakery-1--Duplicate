@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Crave Bakery</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="nav-logo"></div>
+        <div class="nav-links"></div>
+        <div class="mobile-menu-btn">☰</div>
+    </nav>
+
+    <section style="padding-top: 8rem;">
+        <h1 class="section-title">Get in Touch</h1>
+        <div class="contact-grid">
+            <div id="contact-info">
+                <!-- Injected by JS -->
+            </div>
+            <div id="contact-map">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <footer></footer>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
