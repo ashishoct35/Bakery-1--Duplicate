@@ -255,7 +255,7 @@
                 {
                     "name": "Red Velvet Cake",
                     "price": "NPR 850",
-                    "image": "images/logo.jpg.jpg",
+                    "image": "images/panda.jpg.png",
                     "tags": []
                 },
                 {
@@ -281,13 +281,13 @@
                 {
                     "name": "Pain au Chocolat",
                     "price": "NPR 180",
-                    "image": "images/menu-pain-chocolat.jpg",
+                    "image": "images/panda.jpg.png",
                     "tags": []
                 },
                 {
                     "name": "Oreo Milkshake",
                     "price": "NPR 280",
-                    "image": "images/menu-oreo-milkshake.jpg",
+                    "image": "images/panda.jpg.png",
                     "tags": [
                         "popular"
                     ]
@@ -298,12 +298,6 @@
                     "image": "images/menu-latte.jpg",
                     "tags": []
                 },
-                {
-                    "name": "Cappuccino",
-                    "price": "NPR 200",
-                    "image": "images/menu-cappuccino.jpg",
-                    "tags": []
-                }
             ]
         }
     ],
